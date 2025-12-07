@@ -1,0 +1,17 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f1e1" />
+      <stop offset="100%" stop-color="#e7d8bf" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.15 0" />
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply" />
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#sand)" />
+  <rect width="400" height="300" fill="#d9c9ad" opacity="0.15" filter="url(#grain)" />
+  <path d="M-20 220 Q120 180 260 210 T420 210" fill="none" stroke="#d9c9ad" stroke-width="18" opacity="0.25" />
+  <path d="M-30 250 Q90 230 210 250 T430 260" fill="none" stroke="#cbb792" stroke-width="10" opacity="0.3" />
+</svg>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clube da Vila - Produtos</title>
+  <link rel="stylesheet" href="../static/css/styles.css" />
+</head>
+<body class="page-products">
+  <div class="site-shell">
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-card left">
+          <h2>Tradição, convivência e lazer</h2>
+          <p>Momentos inesquecíveis para toda a família em um só lugar.</p>
+        </div>
+        <div class="hero-card center">
+          <span>Clube da Vila</span>
+          <strong>Dos Oficiais</strong>
+        </div>
+        <div class="hero-card right">
+          <h3>Sinta-se à vontade e aproveite o melhor do nosso clube.</h3>
+          <p>Estrutura completa, atendimento acolhedor e muita diversão.</p>
+        </div>
+      </div>
+      <div class="hero-illustrations">
+        <img src="../static/img/familia.svg" alt="Família feliz" />
+        <img src="../static/img/boia.svg" alt="Boia de piscina" />
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Página Inicial</a>
+        <a href="members.html">Sócios</a>
+        <a class="current" href="products.html">Produtos</a>
+        <a href="bookings.html">Agendamentos</a>
+        <a data-login-link href="login.html">Login</a>
+        <button data-logout hidden>Sair</button>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <h1>Nossos Produtos</h1>
+        <p>Consulte disponibilidade e valores no quiosque do clube.</p>
+
+        <div class="list-card">
+          <h2>Menu</h2>
+          <ul>
+            <li>
+              <span class="label" data-linkable data-link-target="#editar-coca">Coca-Cola 2L</span>
+              <span class="price">R$ 10,00</span>
+            </li>
+            <li>
+              <span class="label" data-linkable data-link-target="#editar-heineken">Cerveja Heineken</span>
+              <span class="price">R$ 8,00</span>
+            </li>
+            <li>
+              <span class="label" data-linkable data-link-target="#editar-coco">Coco verde</span>
+              <span class="price">R$ 4,00</span>
+            </li>
+            <li>
+              <span class="label" data-linkable data-link-target="#editar-agua">Água sem gás</span>
+              <span class="price">R$ 2,00</span>
+            </li>
+          </ul>
+          <p class="notice">Valores sujeitos à alteração sem aviso prévio.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      © Developer by YSHA – 2025
+    </footer>
+  </div>
+  <script src="../static/js/app.js"></script>
+</body>
+</html>

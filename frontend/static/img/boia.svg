@@ -1,0 +1,19 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b3e5ff" />
+      <stop offset="100%" stop-color="#0f8ed3" />
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="#0a94d8" />
+  <g transform="translate(80 80)">
+    <circle r="58" fill="url(#ring)" />
+    <circle r="32" fill="#fff" />
+    <g fill="#0a94d8">
+      <path d="M0 -58 A58 58 0 0 1 41 -41 L25 -25 A32 32 0 0 0 0 -32Z" />
+      <path d="M58 0 A58 58 0 0 1 41 41 L25 25 A32 32 0 0 0 32 0Z" />
+      <path d="M0 58 A58 58 0 0 1 -41 41 L-25 25 A32 32 0 0 0 0 32Z" />
+      <path d="M-58 0 A58 58 0 0 1 -41 -41 L-25 -25 A32 32 0 0 0 -32 0Z" />
+    </g>
+  </g>
+</svg>

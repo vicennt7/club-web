@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clube da Vila - Agendamentos</title>
+  <link rel="stylesheet" href="../static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+</head>
+<body class="page-bookings">
+  <div class="site-shell">
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-card left">
+          <h2>Tradição, convivência e lazer</h2>
+          <p>Momentos inesquecíveis para toda a família em um só lugar.</p>
+        </div>
+        <div class="hero-card center">
+          <span>Clube da Vila</span>
+          <strong>Dos Oficiais</strong>
+        </div>
+        <div class="hero-card right">
+          <h3>Sinta-se à vontade e aproveite o melhor do nosso clube.</h3>
+          <p>Estrutura completa, atendimento acolhedor e muita diversão.</p>
+        </div>
+      </div>
+      <div class="hero-illustrations">
+        <img src="../static/img/familia.svg" alt="Família feliz" />
+        <img src="../static/img/boia.svg" alt="Boia de piscina" />
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Página Inicial</a>
+        <a href="members.html">Sócios</a>
+        <a href="products.html">Produtos</a>
+        <a class="current" href="bookings.html">Agendamentos</a>
+        <a data-login-link href="login.html">Login</a>
+        <button data-logout hidden>Sair</button>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <h1>Agendamentos</h1>
+        <p>Consulte os próximos eventos e garanta o seu horário.</p>
+
+        <div class="bookings-layout">
+          <div class="list-card">
+            <h2>Eventos Confirmados</h2>
+            <ul id="booking-list">
+              <li data-booking-date="2025-12-05">
+                <span class="label" data-linkable data-link-target="#editar-confraternizacao">Confraternização de Fim de Ano</span>
+                <span class="price">05/12/2025</span>
+              </li>
+              <li data-booking-date="2025-12-12">
+                <span class="label" data-linkable data-link-target="#editar-yoga">Aula Especial de Yoga</span>
+                <span class="price">12/12/2025</span>
+              </li>
+              <li data-booking-date="2025-12-18">
+                <span class="label" data-linkable data-link-target="#editar-festa">Festa na Piscina Kids</span>
+                <span class="price">18/12/2025</span>
+              </li>
+            </ul>
+            <p class="notice">Datas em vermelho no calendário indicam indisponibilidade.</p>
+          </div>
+
+          <div class="booking-form">
+            <h2>Novo Agendamento</h2>
+            <form id="new-booking-form" method="POST" action="/s3/">
+              <fieldset data-auth-locked>
+                <label>
+                  Nome
+                  <input type="text" name="booking-name" placeholder="Nome" required />
+                </label>
+                <label>
+                  Data
+                  <input type="text" name="booking-date" id="booking-date" placeholder="Data" required />
+                </label>
+                <button type="submit">Agendar</button>
+              </fieldset>
+            </form>
+            <p class="notice">Datas indisponíveis ficam realçadas em vermelho.</p>
+            <p class="notice" data-booking-status></p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      © Developer by YSHA – 2025
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/pt.js"></script>
+  <script src="../static/js/app.js"></script>
+</body>
+</html>

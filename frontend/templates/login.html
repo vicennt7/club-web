@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clube da Vila - Login</title>
+  <link rel="stylesheet" href="../static/css/styles.css" />
+</head>
+<body class="page-login">
+  <div class="site-shell">
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-card left">
+          <h2>Tradição, convivência e lazer</h2>
+          <p>Momentos inesquecíveis para toda a família em um só lugar.</p>
+        </div>
+        <div class="hero-card center">
+          <span>Clube da Vila</span>
+          <strong>Dos Oficiais</strong>
+        </div>
+        <div class="hero-card right">
+          <h3>Sinta-se à vontade e aproveite o melhor do nosso clube.</h3>
+          <p>Estrutura completa, atendimento acolhedor e muita diversão.</p>
+        </div>
+      </div>
+      <div class="hero-illustrations">
+        <img src="../static/img/familia.svg" alt="Família feliz" />
+        <img src="../static/img/boia.svg" alt="Boia de piscina" />
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Página Inicial</a>
+        <a href="members.html">Sócios</a>
+        <a href="products.html">Produtos</a>
+        <a href="bookings.html">Agendamentos</a>
+        <a class="current" data-login-link href="login.html">Login</a>      
+        <button data-logout hidden>Sair</button>                                                     
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <h1>Acesse sua área</h1>
+        <p>Informe suas credenciais para editar conteúdos exclusivos.</p>
+
+        <div class="login-card">
+          <h2>Área do Sócio</h2>
+          <form id="login-form" method="POST" action="#">
+            <label>
+              Usuário
+              <input type="text" name="username" placeholder="Digite seu usuário" required />
+            </label>
+            <label>
+              Senha
+              <input type="password" name="password" placeholder="Digite sua senha" required />
+            </label>
+            <button type="submit">Entrar</button>
+          </form>
+          <div class="alert" data-login-status>Preencha os campos para fazer login.</div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      © Developer by YSHA – 2025
+    </footer>
+  </div>
+  <script src="../static/js/app.js"></script>
+</body>
+</html>
